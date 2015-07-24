@@ -15,4 +15,4 @@ Imagine that we want to trigger some code on double click of a [Button](https://
 
 `});`
 
-Feel free to help by creating new components, finding or solving bugs and <strong>sharing</strong> this Repository! :)
+Feel free to contribute by creating new components, finding or solving bugs and <strong>sharing</strong> this Repository! :)
