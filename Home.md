@@ -2,6 +2,8 @@
 
 The aim of JavaFXUtils Repository, is to create a Framework with some utilities for [JavaFX](https://docs.oracle.com/javafx/2/overview/jfxpub-overview.htm) Framework, creating some small components to help developers building their own applications.
 
+Feel free to contribute by creating new components, finding or solving bugs and <strong>sharing</strong> this Repository! :)
+
 A Component is a simple [Node](https://docs.oracle.com/javase/8/javafx/api/javafx/scene/Node.html) object with some utilities mounted over it, for example:
 Imagine that we want to trigger some code on double click of a [Button](https://docs.oracle.com/javase/8/javafx/api/javafx/scene/control/Button.html). 
 
@@ -22,5 +24,3 @@ On JavaFXUtils there is DoubleClickComponent which deal with click count for you
 `Button button = new Button();`
 
 `new DoubleClickComponent(button, this::onDoubleClick).mount();`
-
-Feel free to contribute by creating new components, finding or solving bugs and <strong>sharing</strong> this Repository! :)
