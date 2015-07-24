@@ -19,7 +19,7 @@ With JavaFX you can do something like:
 
 `});`
 
-On JavaFXUtils there is DoubleClickComponent which deal with click count for you, and you can write the equivalent to the above code like:
+On JavaFXUtils there is DoubleClickComponent which deal with click count for you, so you can write the equivalent to the above code like:
 
 `Button button = new Button();`
 
