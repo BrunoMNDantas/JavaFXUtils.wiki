@@ -38,7 +38,7 @@ Here is a list of all Components existent :
 * [MultiOption](https://github.com/BrunoMNDantas/JavaFXUtils/wiki/MultiOption)
 * [Connector](https://github.com/BrunoMNDantas/JavaFXUtils/wiki/Connector)
 * [Window](https://github.com/BrunoMNDantas/JavaFXUtils/wiki/Window)
-* ChangeButtonOnPass
+* [ChangeButtonOnPass](https://github.com/BrunoMNDantas/JavaFXUtils/wiki/ChangeButtonOnPass)
 * ChangeButtonOnPress
 * ChangeMouseOnPass
 * ChangeMouseOnPress
