@@ -20,19 +20,19 @@ With JavaFX you can do something like:
      });
 ```
 
-On JavaFXUtils there is DoubleClickComponent which deal with click count for you, so you can write the equivalent to the above code like:
+On JavaFXUtils there is DoubleClickable which deal with click count for you, so you can write the equivalent to the above code like:
 
 ```java
      Button button = new Button();
 
-     new DoubleClickComponent(button, this::onDoubleClick).mount();
+     new DoubleClickable(button, this::onDoubleClick).mount();
 ```
 
    
 
 
 Here is a list of all Components existent : 
-* [DoubleClickComponent](https://github.com/BrunoMNDantas/JavaFXUtils/wiki/DoubleClickComponent)
+* [DoubleClickable](https://github.com/BrunoMNDantas/JavaFXUtils/wiki/DoubleClickable)
 * [DescribableComponent](https://github.com/BrunoMNDantas/JavaFXUtils/wiki/DescribableComponent)
 * [DraggableComponent](https://github.com/BrunoMNDantas/JavaFXUtils/wiki/DraggableComponent)
 * [MultiOptionComponent](https://github.com/BrunoMNDantas/JavaFXUtils/wiki/MultiOptionComponent)
