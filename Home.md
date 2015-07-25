@@ -16,7 +16,7 @@ With [JavaFX](https://docs.oracle.com/javafx/2/overview/jfxpub-overview.htm) you
 
      button.setOnMouseClicked((event)->{
           if(event.getClickCount() == 2)
-               ~this.onDoubleClick();
+               this.onDoubleClick();
      });
 ```
 
