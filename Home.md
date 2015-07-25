@@ -9,7 +9,7 @@ Feel free to contribute by creating new components, finding or solving bugs, doc
 A Component is a simple [Node](https://docs.oracle.com/javase/8/javafx/api/javafx/scene/Node.html) object with some utilities mounted over it, for example:
 Imagine that we want to trigger some code on double click of a [Button](https://docs.oracle.com/javase/8/javafx/api/javafx/scene/control/Button.html). 
 
-With JavaFX you can do something like:
+With [JavaFX](https://docs.oracle.com/javafx/2/overview/jfxpub-overview.htm) you can do something like:
 
 ```java
      Button button = new Button();
