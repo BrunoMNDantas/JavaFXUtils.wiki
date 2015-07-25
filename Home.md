@@ -33,10 +33,10 @@ On JavaFXUtils there is DoubleClickable which deal with click count for you, so 
 
 Here is a list of all Components existent : 
 * [DoubleClickable](https://github.com/BrunoMNDantas/JavaFXUtils/wiki/DoubleClickable)
-* [DescribableComponent](https://github.com/BrunoMNDantas/JavaFXUtils/wiki/DescribableComponent)
-* [DraggableComponent](https://github.com/BrunoMNDantas/JavaFXUtils/wiki/DraggableComponent)
-* [MultiOptionComponent](https://github.com/BrunoMNDantas/JavaFXUtils/wiki/MultiOptionComponent)
-* [ConnectorComponent](https://github.com/BrunoMNDantas/JavaFXUtils/wiki/ConnectorComponent)
+* [Describable](https://github.com/BrunoMNDantas/JavaFXUtils/wiki/Describable)
+* [Draggable](https://github.com/BrunoMNDantas/JavaFXUtils/wiki/Draggable)
+* [MultiOption](https://github.com/BrunoMNDantas/JavaFXUtils/wiki/MultiOption)
+* [Connector](https://github.com/BrunoMNDantas/JavaFXUtils/wiki/Connector)
 * Window
 * ChangeButtonOnPass
 * ChangeButtonOnPress
