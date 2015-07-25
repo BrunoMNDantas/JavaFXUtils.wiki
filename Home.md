@@ -28,6 +28,7 @@ On JavaFXUtils there is DoubleClickComponent which deal with click count for you
 `new DoubleClickComponent(button, this::onDoubleClick).mount();`
 
 
+
 Here is a list of all Components existent : 
 * DoubleClickComponent
 * DescribableComponent
