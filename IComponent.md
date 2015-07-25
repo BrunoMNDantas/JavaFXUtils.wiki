@@ -1,1 +1,2 @@
 IComponent
+Component
