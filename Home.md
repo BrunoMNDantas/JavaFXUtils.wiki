@@ -35,7 +35,7 @@ Here is a list of all Components existent :
 * [DoubleClickComponent](https://github.com/BrunoMNDantas/JavaFXUtils/wiki/DoubleClickComponent)
 * [DescribableComponent](https://github.com/BrunoMNDantas/JavaFXUtils/wiki/DescribableComponent)
 * [DraggableComponent](https://github.com/BrunoMNDantas/JavaFXUtils/wiki/DraggableComponent)
-* MultiOptionComponent
+* [MultiOptionComponent](https://github.com/BrunoMNDantas/JavaFXUtils/wiki/MultiOptionComponent)
 * ConnectorComponent
 * Window
 * ChangeButtonOnPass
