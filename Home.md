@@ -20,7 +20,7 @@ With [JavaFX](https://docs.oracle.com/javafx/2/overview/jfxpub-overview.htm) you
      });
 ```
 
-On JavaFXUtils there is DoubleClickable which deal with click count for you, so you can write the equivalent to the above code like:
+On JavaFXUtils there is [DoubleClickable](https://github.com/BrunoMNDantas/JavaFXUtils/wiki/DoubleClickable) which deal with click count for you, so you can write the equivalent to the above code like:
 
 ```java
      Button button = new Button();
@@ -44,4 +44,3 @@ Here is a list of all Components existent :
 * [ChangeMouseOnPress](https://github.com/BrunoMNDantas/JavaFXUtils/wiki/ChangeMouseOnPress)
 * [ButtonMagnifier](https://github.com/BrunoMNDantas/JavaFXUtils/wiki/ButtonMagnifier)
 * [ImageMagnifier](https://github.com/BrunoMNDantas/JavaFXUtils/wiki/ImageMagnifier)
-
