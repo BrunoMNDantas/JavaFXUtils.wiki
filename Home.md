@@ -11,22 +11,23 @@ Imagine that we want to trigger some code on double click of a [Button](https://
 
 With JavaFX you can do something like:
 
-     `Button button = new Button();`
+```java
+     Button button = new Button();
 
-     `button.setOnMouseClicked((event)->{`
-
-          `if(event.getClickCount() == 2)`
-
-               `onDoubleClick();`
-
-     `});`
+     button.setOnMouseClicked((event)->{
+          if(event.getClickCount() == 2)
+               onDoubleClick();
+     });
+```
 
 On JavaFXUtils there is DoubleClickComponent which deal with click count for you, so you can write the equivalent to the above code like:
 
-     `Button button = new Button();`
+```java
+     Button button = new Button();
+     new DoubleClickComponent(button, this::onDoubleClick).mount();
+```
 
-     `new DoubleClickComponent(button, this::onDoubleClick).mount();`
-
+   
 
 
 Here is a list of all Components existent : 
@@ -42,6 +43,5 @@ Here is a list of all Components existent :
 * ChangeMouseOnPress
 * MagnifyButton
 * MagnifyImage
-
 
 
