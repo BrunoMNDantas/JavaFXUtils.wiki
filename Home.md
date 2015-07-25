@@ -42,7 +42,6 @@ Here is a list of all Components existent :
 * [ChangeButtonOnPress](https://github.com/BrunoMNDantas/JavaFXUtils/wiki/ChangeButtonOnPress)
 * [ChangeMouseOnPass](https://github.com/BrunoMNDantas/JavaFXUtils/wiki/ChangeMouseOnPass)
 * [ChangeMouseOnPress](https://github.com/BrunoMNDantas/JavaFXUtils/wiki/ChangeMouseOnPress)
-* MagnifyButton
-* MagnifyImage
-
+* ButtonMagnifier
+* ImageMagnifier
 
