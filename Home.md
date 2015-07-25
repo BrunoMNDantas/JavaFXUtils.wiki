@@ -32,8 +32,8 @@ On JavaFXUtils there is DoubleClickComponent which deal with click count for you
 
 
 Here is a list of all Components existent : 
-* DoubleClickComponent
-* DescribableComponent
+* [DoubleClickComponent](https://github.com/BrunoMNDantas/JavaFXUtils/wiki/DoubleClickComponent)
+* [DescribableComponent](https://github.com/BrunoMNDantas/JavaFXUtils/wiki/DescribableComponent)
 * DraggableComponent
 * MultiOptionComponent
 * ConnectorComponent
