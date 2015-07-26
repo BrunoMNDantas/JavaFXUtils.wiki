@@ -32,15 +32,15 @@ On JavaFXUtils there is [DoubleClickable](https://github.com/BrunoMNDantas/JavaF
 
 
 Here is a list of all Components existent : 
-* [DoubleClickable](https://github.com/BrunoMNDantas/JavaFXUtils/wiki/DoubleClickable)
-* [Tip](https://github.com/BrunoMNDantas/JavaFXUtils/wiki/Tip)
-* [Draggable](https://github.com/BrunoMNDantas/JavaFXUtils/wiki/Draggable)
-* [MultiOption](https://github.com/BrunoMNDantas/JavaFXUtils/wiki/MultiOption)
-* [Connector](https://github.com/BrunoMNDantas/JavaFXUtils/wiki/Connector)
-* [Window](https://github.com/BrunoMNDantas/JavaFXUtils/wiki/Window)
-* [ChangeButtonOnPass](https://github.com/BrunoMNDantas/JavaFXUtils/wiki/ChangeButtonOnPass)
-* [ChangeButtonOnPress](https://github.com/BrunoMNDantas/JavaFXUtils/wiki/ChangeButtonOnPress)
-* [ChangeMouseOnPass](https://github.com/BrunoMNDantas/JavaFXUtils/wiki/ChangeMouseOnPass)
-* [ChangeMouseOnPress](https://github.com/BrunoMNDantas/JavaFXUtils/wiki/ChangeMouseOnPress)
-* [ButtonMagnifier](https://github.com/BrunoMNDantas/JavaFXUtils/wiki/ButtonMagnifier)
-* [ImageMagnifier](https://github.com/BrunoMNDantas/JavaFXUtils/wiki/ImageMagnifier)
+* [DoubleClickable](https://github.com/BrunoMNDantas/JavaFXUtils/wiki/DoubleClickable)                src
+* [Tip](https://github.com/BrunoMNDantas/JavaFXUtils/wiki/Tip)                                        src
+* [Draggable](https://github.com/BrunoMNDantas/JavaFXUtils/wiki/Draggable)                            src
+* [MultiOption](https://github.com/BrunoMNDantas/JavaFXUtils/wiki/MultiOption)                        src
+* [Connector](https://github.com/BrunoMNDantas/JavaFXUtils/wiki/Connector)                            src                        
+* [Window](https://github.com/BrunoMNDantas/JavaFXUtils/wiki/Window)                                  src
+* [ChangeButtonOnPass](https://github.com/BrunoMNDantas/JavaFXUtils/wiki/ChangeButtonOnPass)          src
+* [ChangeButtonOnPress](https://github.com/BrunoMNDantas/JavaFXUtils/wiki/ChangeButtonOnPress)        src
+* [ChangeMouseOnPass](https://github.com/BrunoMNDantas/JavaFXUtils/wiki/ChangeMouseOnPass)            src
+* [ChangeMouseOnPress](https://github.com/BrunoMNDantas/JavaFXUtils/wiki/ChangeMouseOnPress)          src
+* [ButtonMagnifier](https://github.com/BrunoMNDantas/JavaFXUtils/wiki/ButtonMagnifier)                src
+* [ImageMagnifier](https://github.com/BrunoMNDantas/JavaFXUtils/wiki/ImageMagnifier)                  src
