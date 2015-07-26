@@ -40,6 +40,8 @@ All Components existent :
 | Component                    |   src   |   demo   |
 | Component                    |   src   |   demo   |
 | Component                    |   src   |   demo   |
+| Component                    |   src   |   demo   |
+| Component                    |   src   |   demo   |
 
 
 * [Draggable](https://github.com/BrunoMNDantas/JavaFXUtils/wiki/Draggable)
