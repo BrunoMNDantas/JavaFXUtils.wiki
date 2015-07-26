@@ -33,38 +33,38 @@ On JavaFXUtils there is [DoubleClickable](https://github.com/BrunoMNDantas/JavaF
 
 Here is a list of all Components existent : 
 * [DoubleClickable](https://github.com/BrunoMNDantas/JavaFXUtils/wiki/DoubleClickable)
-* * src
-* * demo
+  * src
+  * demo
 * [Tip](https://github.com/BrunoMNDantas/JavaFXUtils/wiki/Tip)
-* * src
-* * demo
+  * src
+  * demo
 * [Draggable](https://github.com/BrunoMNDantas/JavaFXUtils/wiki/Draggable)
-* * src
-* * demo
+  * src
+  * demo
 * [MultiOption](https://github.com/BrunoMNDantas/JavaFXUtils/wiki/MultiOption)
-* * src
-* * demo
+  * src
+  * demo
 * [Connector](https://github.com/BrunoMNDantas/JavaFXUtils/wiki/Connector)
-* * src
-* * demo
+  * src
+  * demo
 * [Window](https://github.com/BrunoMNDantas/JavaFXUtils/wiki/Window)
-* * src
-* * demo
+  * src
+  * demo
 * [ChangeButtonOnPass](https://github.com/BrunoMNDantas/JavaFXUtils/wiki/ChangeButtonOnPass)
-* * src
-* * demo
+  * src
+  * demo
 * [ChangeButtonOnPress](https://github.com/BrunoMNDantas/JavaFXUtils/wiki/ChangeButtonOnPress)
-* * src
-* * demo
+  * src
+  * demo
 * [ChangeMouseOnPass](https://github.com/BrunoMNDantas/JavaFXUtils/wiki/ChangeMouseOnPass)
-* * src
-* * demo
+  * src
+  * demo
 * [ChangeMouseOnPress](https://github.com/BrunoMNDantas/JavaFXUtils/wiki/ChangeMouseOnPress)
-* * src
-* * demo
+  * src
+  * demo
 * [ButtonMagnifier](https://github.com/BrunoMNDantas/JavaFXUtils/wiki/ButtonMagnifier)
-* * src
-* * demo
+  * src
+  * demo
 * [ImageMagnifier](https://github.com/BrunoMNDantas/JavaFXUtils/wiki/ImageMagnifier)
-* * src
-* * demo
+  * src
+  * demo
