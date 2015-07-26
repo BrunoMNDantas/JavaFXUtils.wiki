@@ -31,7 +31,7 @@ On JavaFXUtils there is [DoubleClickable](https://github.com/BrunoMNDantas/JavaF
    
 
 
-All Components existent : 
+All components existent: 
 
 |   Component   |   src   |   demo   |
 | ---------------------------- |:-------:| --------:|
