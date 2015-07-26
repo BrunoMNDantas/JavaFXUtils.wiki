@@ -43,6 +43,7 @@ All components existent:
 | [Connector](https://github.com/BrunoMNDantas/JavaFXUtils/wiki/Connector)                     | src | demo |
 | [DoubleClickable](https://github.com/BrunoMNDantas/JavaFXUtils/wiki/DoubleClickable)         | src | demo |
 | [Draggable](https://github.com/BrunoMNDantas/JavaFXUtils/wiki/Draggable)                     | src | demo |
+| [FXMLFile](https://github.com/BrunoMNDantas/JavaFXUtils/wiki/FXMLFile)                       | src | demo |
 | [ImageMagnifier](https://github.com/BrunoMNDantas/JavaFXUtils/wiki/ImageMagnifier)           | src | demo |
 | [MultiOption](https://github.com/BrunoMNDantas/JavaFXUtils/wiki/MultiOption)                 | src | demo |
 | [Tip](https://github.com/BrunoMNDantas/JavaFXUtils/wiki/Tip)                                 | src | demo |
