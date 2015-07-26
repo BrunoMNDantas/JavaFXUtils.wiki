@@ -33,7 +33,7 @@ On JavaFXUtils there is [DoubleClickable](https://github.com/BrunoMNDantas/JavaF
 
 Here is a list of all Components existent : 
 * [DoubleClickable](https://github.com/BrunoMNDantas/JavaFXUtils/wiki/DoubleClickable)
-* [Describable](https://github.com/BrunoMNDantas/JavaFXUtils/wiki/Describable)
+* [Tip](https://github.com/BrunoMNDantas/JavaFXUtils/wiki/Tip)
 * [Draggable](https://github.com/BrunoMNDantas/JavaFXUtils/wiki/Draggable)
 * [MultiOption](https://github.com/BrunoMNDantas/JavaFXUtils/wiki/MultiOption)
 * [Connector](https://github.com/BrunoMNDantas/JavaFXUtils/wiki/Connector)
