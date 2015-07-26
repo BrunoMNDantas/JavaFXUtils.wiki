@@ -35,15 +35,15 @@ All Components existent :
 
 |   Component   |   src   |   demo   |
 | ---------------------------- |:-------:| --------:|
-| [DoubleClickable](https://github.com/BrunoMNDantas/JavaFXUtils/wiki/DoubleClickable)         | src | demo |
-| [Tip](https://github.com/BrunoMNDantas/JavaFXUtils/wiki/Tip)                                 | src | demo |
-| [Draggable](https://github.com/BrunoMNDantas/JavaFXUtils/wiki/Draggable)                     | src | demo |
-| [MultiOption](https://github.com/BrunoMNDantas/JavaFXUtils/wiki/MultiOption)                 | src | demo |
-| [Connector](https://github.com/BrunoMNDantas/JavaFXUtils/wiki/Connector)                     | src | demo |
-| [Window](https://github.com/BrunoMNDantas/JavaFXUtils/wiki/Window)                           | src | demo |
+| [ButtonMagnifier](https://github.com/BrunoMNDantas/JavaFXUtils/wiki/ButtonMagnifier)         | src | demo |
 | [ChangeButtonOnPass](https://github.com/BrunoMNDantas/JavaFXUtils/wiki/ChangeButtonOnPass)   | src | demo |
 | [ChangeButtonOnPress](https://github.com/BrunoMNDantas/JavaFXUtils/wiki/ChangeButtonOnPress) | src | demo |
 | [ChangeMouseOnPass](https://github.com/BrunoMNDantas/JavaFXUtils/wiki/ChangeMouseOnPass)     | src | demo |
 | [ChangeMouseOnPress](https://github.com/BrunoMNDantas/JavaFXUtils/wiki/ChangeMouseOnPress)   | src | demo |
-| [ButtonMagnifier](https://github.com/BrunoMNDantas/JavaFXUtils/wiki/ButtonMagnifier)         | src | demo |
+| [Connector](https://github.com/BrunoMNDantas/JavaFXUtils/wiki/Connector)                     | src | demo |
+| [DoubleClickable](https://github.com/BrunoMNDantas/JavaFXUtils/wiki/DoubleClickable)         | src | demo |
+| [Draggable](https://github.com/BrunoMNDantas/JavaFXUtils/wiki/Draggable)                     | src | demo |
 | [ImageMagnifier](https://github.com/BrunoMNDantas/JavaFXUtils/wiki/ImageMagnifier)           | src | demo |
+| [MultiOption](https://github.com/BrunoMNDantas/JavaFXUtils/wiki/MultiOption)                 | src | demo |
+| [Tip](https://github.com/BrunoMNDantas/JavaFXUtils/wiki/Tip)                                 | src | demo |
+| [Window](https://github.com/BrunoMNDantas/JavaFXUtils/wiki/Window)                           | src | demo |
