@@ -33,44 +33,26 @@ On JavaFXUtils there is [DoubleClickable](https://github.com/BrunoMNDantas/JavaF
 
 All Components existent : 
 
-| Component                    |   src   |   demo   |
+|   Component   |   src   |   demo   |
 | ---------------------------- |:-------:| --------:|
 | [DoubleClickable](https://github.com/BrunoMNDantas/JavaFXUtils/wiki/DoubleClickable)|   src   |   demo   |
 | [Tip](https://github.com/BrunoMNDantas/JavaFXUtils/wiki/Tip)|   src   |   demo   |
-| Component                    |   src   |   demo   |
+| [Draggable](https://github.com/BrunoMNDantas/JavaFXUtils/wiki/Draggable)|   src   |   demo   |
+| [MultiOption](https://github.com/BrunoMNDantas/JavaFXUtils/wiki/MultiOption)|   demo   |
+| [Connector](https://github.com/BrunoMNDantas/JavaFXUtils/wiki/Connector)|   src   |   demo   |
+| [Window](https://github.com/BrunoMNDantas/JavaFXUtils/wiki/Window)|   src   |   demo   |
 | Component                    |   src   |   demo   |
 | Component                    |   src   |   demo   |
 | Component                    |   src   |   demo   |
 | Component                    |   src   |   demo   |
 
 
-* [Draggable](https://github.com/BrunoMNDantas/JavaFXUtils/wiki/Draggable)
-  * src
-  * demo
-* [MultiOption](https://github.com/BrunoMNDantas/JavaFXUtils/wiki/MultiOption)
-  * src
-  * demo
-* [Connector](https://github.com/BrunoMNDantas/JavaFXUtils/wiki/Connector)
-  * src
-  * demo
-* [Window](https://github.com/BrunoMNDantas/JavaFXUtils/wiki/Window)
-  * src
-  * demo
+
+* 
+* 
 * [ChangeButtonOnPass](https://github.com/BrunoMNDantas/JavaFXUtils/wiki/ChangeButtonOnPass)
-  * src
-  * demo
 * [ChangeButtonOnPress](https://github.com/BrunoMNDantas/JavaFXUtils/wiki/ChangeButtonOnPress)
-  * src
-  * demo
 * [ChangeMouseOnPass](https://github.com/BrunoMNDantas/JavaFXUtils/wiki/ChangeMouseOnPass)
-  * src
-  * demo
 * [ChangeMouseOnPress](https://github.com/BrunoMNDantas/JavaFXUtils/wiki/ChangeMouseOnPress)
-  * src
-  * demo
 * [ButtonMagnifier](https://github.com/BrunoMNDantas/JavaFXUtils/wiki/ButtonMagnifier)
-  * src
-  * demo
 * [ImageMagnifier](https://github.com/BrunoMNDantas/JavaFXUtils/wiki/ImageMagnifier)
-  * src
-  * demo
