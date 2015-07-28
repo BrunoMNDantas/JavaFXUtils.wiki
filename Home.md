@@ -84,7 +84,7 @@ All mounter components existent:
 
 |   Component   |   src   |   demo   |
 | ---------------------------- |:-------:| --------:|
-| [ButtonMounter](https://github.com/BrunoMNDantas/JavaFXUtils/wiki/ButtonMounter)                         | [src](https://github.com/BrunoMNDantas/JavaFXUtils/blob/master/Framework/src/components/mount/ButtonMounter.java)| demo |
-| [ComponentMounter](https://github.com/BrunoMNDantas/JavaFXUtils/wiki/ComponentMounter)                         | [src](https://github.com/BrunoMNDantas/JavaFXUtils/blob/master/Framework/src/components/mount/ComponentMounter.java)| demo |
-| [ControlMounter](https://github.com/BrunoMNDantas/JavaFXUtils/wiki/ControlMounter)             | [src](https://github.com/BrunoMNDantas/JavaFXUtils/blob/master/Framework/src/components/mount/ControlMounter.java)| demo |
-| [ImagetMounter](https://github.com/BrunoMNDantas/JavaFXUtils/wiki/ImageMounter)                         | [src](https://github.com/BrunoMNDantas/JavaFXUtils/blob/master/Framework/src/components/mount/ImageMounter.java)| demo |
+| [ButtonMounter](https://github.com/BrunoMNDantas/JavaFXUtils/wiki/ButtonMounter)                         | [src](https://github.com/BrunoMNDantas/JavaFXUtils/blob/master/Framework/src/components/mounter/ButtonMounter.java)| demo |
+| [ComponentMounter](https://github.com/BrunoMNDantas/JavaFXUtils/wiki/ComponentMounter)                         | [src](https://github.com/BrunoMNDantas/JavaFXUtils/blob/master/Framework/src/components/mounter/ComponentMounter.java)| demo |
+| [ControlMounter](https://github.com/BrunoMNDantas/JavaFXUtils/wiki/ControlMounter)             | [src](https://github.com/BrunoMNDantas/JavaFXUtils/blob/master/Framework/src/components/mounter/ControlMounter.java)| demo |
+| [ImagetMounter](https://github.com/BrunoMNDantas/JavaFXUtils/wiki/ImageMounter)                         | [src](https://github.com/BrunoMNDantas/JavaFXUtils/blob/master/Framework/src/components/mounter/ImageMounter.java)| demo |
