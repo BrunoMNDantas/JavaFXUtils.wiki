@@ -53,7 +53,7 @@ All components existent:
 | [Window](https://github.com/BrunoMNDantas/JavaFXUtils/wiki/Window)                               | [src](https://github.com/BrunoMNDantas/JavaFXUtils/blob/master/Framework/src/components/Window.java)| demo |
 
 
-It is usual to mount different component over the same node for example
+It is usual to mount different components over the same node for example
 *     Mount tooltip
 *     Mount magnifier
 *     Mount double click
