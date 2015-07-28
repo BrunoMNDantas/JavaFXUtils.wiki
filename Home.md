@@ -57,8 +57,7 @@ It is usual to mount different components over the same node for example
 *     Mount tooltip
 *     Mount magnifier
 *     Mount double click
-
- which will result in code like:
+which will result in code like:
 
 ```java
      Button button;
