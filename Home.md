@@ -44,10 +44,10 @@ All components existent:
 | [DoubleClickable](https://github.com/BrunoMNDantas/JavaFXUtils/wiki/DoubleClickable)             | [src](https://github.com/BrunoMNDantas/JavaFXUtils/blob/master/src/components/DoubleClickable.java)| demo |
 | [FXMLFile](https://github.com/BrunoMNDantas/JavaFXUtils/wiki/FXMLFile)                           | [src](https://github.com/BrunoMNDantas/JavaFXUtils/blob/master/src/components/FXMLFile.java)| demo |
 | [ImageMagnifier](https://github.com/BrunoMNDantas/JavaFXUtils/wiki/ImageMagnifier)               | [src](https://github.com/BrunoMNDantas/JavaFXUtils/blob/master/src/components/animation/magnifier/ImageMagnifier.java)| demo |
-| [Movable](https://github.com/BrunoMNDantas/JavaFXUtils/wiki/Movable)                             | src | demo |
-| [MultiOption](https://github.com/BrunoMNDantas/JavaFXUtils/wiki/MultiOption)                     | src | demo |
-| [PassAnimation](https://github.com/BrunoMNDantas/JavaFXUtils/wiki/PassAnimation)                 | src | demo |
-| [PressAnimation](https://github.com/BrunoMNDantas/JavaFXUtils/wiki/PressAnimation)               | src | demo |
-| [PressAndPassAnimation](https://github.com/BrunoMNDantas/JavaFXUtils/wiki/PressAndPassAnimation) | src | demo |
-| [Tip](https://github.com/BrunoMNDantas/JavaFXUtils/wiki/Tip)                                     | src | demo |
-| [Window](https://github.com/BrunoMNDantas/JavaFXUtils/wiki/Window)                               | src | demo |
+| [Movable](https://github.com/BrunoMNDantas/JavaFXUtils/wiki/Movable)                             | [src](https://github.com/BrunoMNDantas/JavaFXUtils/blob/master/src/components/Movable.java)| demo |
+| [MultiOption](https://github.com/BrunoMNDantas/JavaFXUtils/wiki/MultiOption)                     | [src](https://github.com/BrunoMNDantas/JavaFXUtils/blob/master/src/components/multiOption/MultiOption.java)| demo |
+| [PassAnimation](https://github.com/BrunoMNDantas/JavaFXUtils/wiki/PassAnimation)                 | [src](https://github.com/BrunoMNDantas/JavaFXUtils/blob/master/src/components/animation/PassAnimation.java)| demo |
+| [PressAnimation](https://github.com/BrunoMNDantas/JavaFXUtils/wiki/PressAnimation)               | [src](https://github.com/BrunoMNDantas/JavaFXUtils/blob/master/src/components/animation/PressAnimation.java)| demo |
+| [PressAndPassAnimation](https://github.com/BrunoMNDantas/JavaFXUtils/wiki/PressAndPassAnimation) | [src](https://github.com/BrunoMNDantas/JavaFXUtils/blob/master/src/components/animation/PressAndPassAnimation.java)| demo |
+| [Tip](https://github.com/BrunoMNDantas/JavaFXUtils/wiki/Tip)                                     | [src](https://github.com/BrunoMNDantas/JavaFXUtils/blob/master/src/components/Tip.java) | demo |
+| [Window](https://github.com/BrunoMNDantas/JavaFXUtils/wiki/Window)                               | [src](https://github.com/BrunoMNDantas/JavaFXUtils/blob/master/src/components/Window.java)| demo |
