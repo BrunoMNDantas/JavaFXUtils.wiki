@@ -68,7 +68,7 @@ which will result in code like:
      new DoubleClickable(button, this::OnDoubleClick).mount();
 ```
 
-To avoid pass always the same node and invoke mount for all components there is ComponentMounter and some extensions (which can be seen on table bellow) like ButtonMounter. This components permit to chain various components and mount them over the same node. This classes permits to write the equivalent to the above code like:
+To avoid pass always the same node and invoke mount for all components there is [ComponentMounter](https://github.com/BrunoMNDantas/JavaFXUtils/wiki/ComponentMounter) and some extensions (which can be seen on table bellow) like [ButtonMounter](https://github.com/BrunoMNDantas/JavaFXUtils/wiki/ButtonMounter). This components permit to chain various components and mount them over the same node. This classes permits to write the equivalent to the above code like:
 
 ```java
      Button button;
