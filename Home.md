@@ -68,6 +68,8 @@ which will result in code like:
      new DoubleClickable(button, this::OnDoubleClick).mount();
 ```
 
+to avoid pass always the same node and invoke mount for all components there is ComponentMounter and some extensions (which can be seen on table bellow) like ButtonMounter, which permits to chain various component a mount them over the same node. This classes permits to write the equivalent to the above code like:
+
 ```java
      Button button;
 		
