@@ -51,3 +51,29 @@ All components existent:
 | [PressAndPassAnimation](https://github.com/BrunoMNDantas/JavaFXUtils/wiki/PressAndPassAnimation) | [src](https://github.com/BrunoMNDantas/JavaFXUtils/blob/master/Framework/src/components/animation/PressAndPassAnimation.java)| demo |
 | [Tip](https://github.com/BrunoMNDantas/JavaFXUtils/wiki/Tip)                                     | [src](https://github.com/BrunoMNDantas/JavaFXUtils/blob/master/Framework/src/components/Tip.java) | demo |
 | [Window](https://github.com/BrunoMNDantas/JavaFXUtils/wiki/Window)                               | [src](https://github.com/BrunoMNDantas/JavaFXUtils/blob/master/Framework/src/components/Window.java)| demo |
+
+
+It is usual to mount different component over the same node for example
+*     Mount tooltip
+*     Mount magnifier
+*     Mount double click
+
+ which will result in code like:
+
+```java
+     Button button;
+		
+     new ButtonMagnifier(button).mount();
+     new Tip(button, "Button with Tip").mount();
+     new DoubleClickable(button, this::OnDoubleClick).mount();
+```
+
+```java
+     Button button;
+		
+     new  ButtonMounter(button)
+          .buttonMagnifier()
+          .tip("Button with Tip")
+          .doubleClickable(this::onDoubleClick)
+          .mount();
+```
