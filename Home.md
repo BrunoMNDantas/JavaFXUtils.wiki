@@ -80,7 +80,7 @@ To avoid pass always the same node and invoke mount for all components there is 
           .mount();
 ```
 
-All mounter components existen: 
+All mounter components existent: 
 
 |   Component   |   src   |   demo   |
 | ---------------------------- |:-------:| --------:|
