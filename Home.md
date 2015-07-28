@@ -41,7 +41,6 @@ All components existent:
 | [ChangeButtonOnPress](https://github.com/BrunoMNDantas/JavaFXUtils/wiki/ChangeButtonOnPress)     | src | demo |
 | [ChangeMouseOnPass](https://github.com/BrunoMNDantas/JavaFXUtils/wiki/ChangeMouseOnPass)         | src | demo |
 | [ChangeMouseOnPress](https://github.com/BrunoMNDantas/JavaFXUtils/wiki/ChangeMouseOnPress)       | src | demo |
-| [Connector](https://github.com/BrunoMNDantas/JavaFXUtils/wiki/Connector)                         | src | demo |
 | [DoubleClickable](https://github.com/BrunoMNDantas/JavaFXUtils/wiki/DoubleClickable)             | src | demo |
 | [FXMLFile](https://github.com/BrunoMNDantas/JavaFXUtils/wiki/FXMLFile)                           | src | demo |
 | [ImageMagnifier](https://github.com/BrunoMNDantas/JavaFXUtils/wiki/ImageMagnifier)               | src | demo |
