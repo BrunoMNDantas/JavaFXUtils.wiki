@@ -49,7 +49,7 @@ All components existent:
 | [PassAnimation](https://github.com/BrunoMNDantas/JavaFXUtils/wiki/PassAnimation)                 | [src](https://github.com/BrunoMNDantas/JavaFXUtils/blob/master/Framework/src/components/animation/PassAnimation.java)| - | - |
 | [PressAnimation](https://github.com/BrunoMNDantas/JavaFXUtils/wiki/PressAnimation)               | [src](https://github.com/BrunoMNDantas/JavaFXUtils/blob/master/Framework/src/components/animation/PressAnimation.java)| -| - |
 | [PressAndPassAnimation](https://github.com/BrunoMNDantas/JavaFXUtils/wiki/PressAndPassAnimation) | [src](https://github.com/BrunoMNDantas/JavaFXUtils/blob/master/Framework/src/components/animation/PressAndPassAnimation.java)| - | - |
-| [Tip](https://github.com/BrunoMNDantas/JavaFXUtils/wiki/Tip)                                     | [src](https://github.com/BrunoMNDantas/JavaFXUtils/blob/master/Framework/src/components/Tip.java) | demoSrc | demoDownload |
+| [Tip](https://github.com/BrunoMNDantas/JavaFXUtils/wiki/Tip)                                     | [src](https://github.com/BrunoMNDantas/JavaFXUtils/blob/master/Framework/src/components/Tip.java) |[demoSrc](https://github.com/BrunoMNDantas/JavaFXUtils/tree/master/Demos/Tip/Project/src) | [demoDownload](http://www.mediafire.com/download/s8z36fbi94t6b5p/Demo.jar) |
 | [Window](https://github.com/BrunoMNDantas/JavaFXUtils/wiki/Window)                               | [src](https://github.com/BrunoMNDantas/JavaFXUtils/blob/master/Framework/src/components/Window.java)| demoSrc | demoDownload |
 
 
