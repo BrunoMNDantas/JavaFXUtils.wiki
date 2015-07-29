@@ -25,7 +25,7 @@ On JavaFXUtils there is [DoubleClickable](https://github.com/BrunoMNDantas/JavaF
 ```java
      Button button = new Button();
 
-     new DoubleClickable(button, this::onDoubleClick).mount();
+     new DoubleClickable<>(button, this::onDoubleClick).mount();
 ```
 
    
