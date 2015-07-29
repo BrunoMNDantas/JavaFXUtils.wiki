@@ -33,7 +33,7 @@ On JavaFXUtils there is [DoubleClickable](https://github.com/BrunoMNDantas/JavaF
 
 All components existent: 
 
-|   Component   |   src   |   demo   |
+|   Component   |   src   |   demo Src   |   demo Download   |
 | ---------------------------- |:-------:| --------:|
 | [Animation](https://github.com/BrunoMNDantas/JavaFXUtils/wiki/Animation)                         | [src](https://github.com/BrunoMNDantas/JavaFXUtils/blob/master/Framework/src/components/animation/Animation.java)|demo Src | demo Download |
 | [ButtonMagnifier](https://github.com/BrunoMNDantas/JavaFXUtils/wiki/ButtonMagnifier)             | [src](https://github.com/BrunoMNDantas/JavaFXUtils/blob/master/Framework/src/components/animation/magnifier/ButtonMagnifier.java)| demo Src | demo Download |
