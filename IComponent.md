@@ -1,3 +1,0 @@
-IComponent
-
-Component
